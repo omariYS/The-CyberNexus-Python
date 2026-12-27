@@ -101,6 +101,8 @@ This repository is a record of your learning journey throughout The CyberNexus p
 
 By the end of the programme, it should demonstrate not only what you have learned but also your ability to write, organise, explain, and maintain code.
 
+This repository is maintained as part of my CyberNexus learning journey.
+
 **Learn. Practise. Document. Build.**
 
 *The CyberNexus – Building skills through consistency and practical learning.*
